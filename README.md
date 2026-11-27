@@ -4,7 +4,7 @@ A small Electron app that converts image sequences into optimized animated WebP 
 
 ## Download
 
-**[Download WebP Sequence-0.0.1-portable.exe](https://github.com/dipeshKhadka/webp-sequence-converter/releases/download/v0.0.1/WebP.Sequence-0.0.1-portable.exe)** - Ready to use, no installation needed!
+**[Download WebP Sequence-0.0.1-portable.exe](https://github.com/di-dk/webp-sequence-converter/releases/download/v0.0.1/WebP.Sequence-0.0.1-portable.exe)** - Ready to use, no installation needed!
 
 ## Features
 
@@ -19,13 +19,13 @@ A small Electron app that converts image sequences into optimized animated WebP 
 
 ### Option 1: Download the Executable (Recommended)
 
-Download `WebP Sequence-0.0.1-portable.exe` from [Releases](https://github.com/dipeshKhadka/webp-sequence-converter/releases) and run it directly.
+Download `WebP Sequence-0.0.1-portable.exe` from [Releases](https://github.com/di-dk/webp-sequence-converter/releases) and run it directly.
 
 ### Option 2: Build from Source
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/dipeshKhadka/webp-sequence-converter.git
+   git clone https://github.com/di-dk/webp-sequence-converter.git
    cd webp-sequence-converter
    ```
 2. Install dependencies:
